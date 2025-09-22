@@ -1,0 +1,32 @@
+[
+  {
+    "tag_name": "Calculation.SetPoints.Boolean",
+    "node_id": "StringNodeId(ns=2;s=Calculation.SetPoints.Boolean)",
+    "value": "",
+    "data_type": ""
+  },
+  {
+    "tag_name": "Simulation->Random",
+    "node_id": "StringNodeId(ns=2;s=Simulation->Random)",
+    "value": "",
+    "data_type": ""
+  },
+  {
+    "tag_name": "Simulation->RandomArray",
+    "node_id": "StringNodeId(ns=2;s=Simulation->RandomArray)",
+    "value": "",
+    "data_type": ""
+  },
+  {
+    "tag_name": "Simulation->Text",
+    "node_id": "StringNodeId(ns=2;s=Simulation->Text)",
+    "value": "",
+    "data_type": ""
+  },
+  {
+    "tag_name": "Calculation.Text.StringNumbers",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Text.StringNumbers)",
+    "value": "",
+    "data_type": ""
+  }
+]

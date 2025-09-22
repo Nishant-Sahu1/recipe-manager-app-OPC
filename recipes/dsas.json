@@ -1,0 +1,50 @@
+[
+  {
+    "tag_name": "Calculation.Random.Int4",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.Int4)",
+    "value": "",
+    "data_type": "Unknown"
+  },
+  {
+    "tag_name": "Calculation.Random.Int8",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.Int8)",
+    "value": "",
+    "data_type": "Unknown"
+  },
+  {
+    "tag_name": "Calculation.Random.Int2",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.Int2)",
+    "value": "",
+    "data_type": "Unknown"
+  },
+  {
+    "tag_name": "Calculation.Random.Double",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.Double)",
+    "value": "",
+    "data_type": "Unknown"
+  },
+  {
+    "tag_name": "Calculation.Random.Int64",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.Int64)",
+    "value": "",
+    "data_type": "Unknown"
+  },
+  {
+    "tag_name": "Calculation.Random.String",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.String)",
+    "value": "",
+    "data_type": "Unknown"
+  },
+  {
+    "tag_name": "Calculation.Random.UInt2",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.UInt2)",
+    "value": "",
+    "data_type": "Unknown"
+  },
+  {
+    "tag_name": "Calculation.Random.UInt64",
+    "node_id": "StringNodeId(ns=2;s=Calculation.Random.UInt64)",
+    "value": "",
+    "data_type": "Unknown"
+  }
+]
