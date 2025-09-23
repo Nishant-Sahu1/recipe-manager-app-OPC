@@ -1,6 +1,6 @@
 """
 recipe_manager.py
-Manages recipes (collections of node ids and values). Supports JSON persistence and Excel import/export.
+Manages recipes (collections of node ids and value). Supports JSON persistence and Excel import/export.
 """
 
 import json
